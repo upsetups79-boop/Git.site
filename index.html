@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>D.Labs Soluções Digitais — Sites e sistemas que vendem</title>
+<meta name="description" content="Sites, landing pages, apps e automações de WhatsApp para negócios locais. Uberaba-MG, atendimento online em todo o Brasil.">
+<meta name="theme-color" content="#050a18">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#050a18;--panel:#0b1328;--line:#1e2c52;--text:#e8eefc;--muted:#93a3c7;--cyan:#4cd8ff;--blue:#3d63ff;--green:#25d366}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{font:400 1rem/1.65 Inter,system-ui,sans-serif;background:var(--bg);color:var(--text);overflow-x:hidden}
+h1,h2,h3,.logo{font-family:'Space Grotesk',system-ui,sans-serif;line-height:1.15;letter-spacing:-.02em}
+a{color:inherit;text-decoration:none}
+a:focus-visible{outline:2px solid var(--cyan);outline-offset:3px}
+.wrap{width:min(1120px,100% - 40px);margin-inline:auto}
+nav{position:sticky;top:0;z-index:10;background:rgba(5,10,24,.75);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:68px;gap:20px}
+.logo{font-size:1.35rem;font-weight:700}.logo b{color:var(--cyan)}
+.links{display:flex;gap:28px;color:var(--muted);font-weight:500;font-size:.95rem}
+.links a:hover{color:var(--text)}
+.btn{display:inline-block;padding:15px 28px;border-radius:10px;font-weight:600;border:1px solid var(--line);transition:transform .2s,box-shadow .2s,border-color .2s}
+.btn:hover{transform:translateY(-2px);border-color:var(--cyan)}
+.btn-wa{background:var(--green);border-color:var(--green);color:#04210f}
+.btn-wa:hover{border-color:var(--green);box-shadow:0 10px 32px rgba(37,211,102,.35)}
+.hero{position:relative;isolation:isolate;padding:96px 0}
+.hero::before{content:"";position:absolute;inset:0;z-index:-1;background-image:linear-gradient(rgba(76,216,255,.08) 1px,transparent 1px),linear-gradient(90deg,rgba(76,216,255,.08) 1px,transparent 1px);background-size:56px 56px;-webkit-mask-image:radial-gradient(ellipse at 70% 30%,#000,transparent 70%);mask-image:radial-gradient(ellipse at 70% 30%,#000,transparent 70%)}
+.hero .wrap{display:grid;grid-template-columns:1.25fr .9fr;gap:64px;align-items:center}
+h1{font-size:clamp(2.6rem,6.5vw,4.6rem);font-weight:700}
+.hero p{color:var(--muted);font-size:1.2rem;max-width:520px;margin:24px 0 36px}
+.actions{display:flex;flex-wrap:wrap;gap:14px}
+.chat{background:linear-gradient(170deg,#101c3b,#080f22);border:1px solid var(--line);border-radius:24px;padding:22px;box-shadow:0 0 90px rgba(61,99,255,.28)}
+.chat header{display:flex;justify-content:space-between;padding-bottom:14px;margin-bottom:18px;border-bottom:1px solid var(--line);font-weight:600}
+.chat header span{color:var(--muted);font-weight:400;font-size:.85rem}
+.msg{max-width:84%;padding:11px 15px;border-radius:14px 14px 14px 4px;background:#17254a;margin-bottom:12px;font-size:.93rem;animation:in .4s both}
+.msg.me{margin-left:auto;background:#0e5c43;border-radius:14px 14px 4px 14px}
+.msg:nth-of-type(2){animation-delay:.8s}.msg:nth-of-type(3){animation-delay:1.6s}.msg:nth-of-type(4){animation-delay:2.4s}
+@keyframes in{from{opacity:0;transform:translateY(8px)}}
+section{padding:96px 0;border-top:1px solid var(--line)}
+h2{font-size:clamp(2rem,4vw,2.8rem);max-width:640px}
+.sub{color:var(--muted);max-width:560px;margin:14px 0 48px;font-size:1.1rem}
+.services{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:18px;overflow:hidden}
+.service{background:var(--panel);padding:36px 30px;transition:background .25s}
+.service:hover{background:#101b38}
+.service svg{width:36px;height:36px;fill:none;stroke:var(--cyan);stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;margin-bottom:28px}
+h3{font-size:1.3rem;margin-bottom:10px}
+.service p,.proj p{color:var(--muted)}
+.projects{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:24px}
+.proj{background:var(--panel);border:1px solid var(--line);border-radius:18px;overflow:hidden;transition:border-color .25s}
+.proj:hover{border-color:var(--cyan)}
+.thumb{aspect-ratio:16/10;overflow:hidden;background:linear-gradient(135deg,#14255a,#0a3a52)}
+.thumb img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s}
+.proj:hover img{transform:scale(1.05)}
+.proj .body{padding:24px}
+.proj small{display:block;color:var(--cyan);font-weight:600;font-size:.85rem;margin-bottom:8px}
+.contact{text-align:center;background:radial-gradient(ellipse at 50% 120%,rgba(61,99,255,.45),transparent 65%)}
+.contact h2,.contact .sub{margin-inline:auto}
+.contact .sub{margin-block:16px 34px}
+footer{border-top:1px solid var(--line);padding:36px 0 110px;color:var(--muted);font-size:.92rem;text-align:center}
+footer .logo{display:block;color:var(--text);margin-bottom:8px}
+.float{position:fixed;right:20px;bottom:calc(20px + env(safe-area-inset-bottom,0px));z-index:20;width:60px;height:60px;border-radius:50%;background:var(--green);display:grid;place-items:center;box-shadow:0 10px 28px rgba(0,0,0,.5)}
+.float svg{width:30px;height:30px;fill:none;stroke:#04210f;stroke-width:2;stroke-linejoin:round}
+@media(max-width:860px){.hero{padding:64px 0}.hero .wrap{grid-template-columns:1fr;gap:48px}.links{display:none}section{padding:72px 0}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<nav>
+  <div class="wrap">
+    <a class="logo" href="#inicio">D<b>.</b>Labs</a>
+    <div class="links"><a href="#servicos">Serviços</a><a href="#projetos">Projetos</a><a href="#contato">Contato</a></div>
+  </div>
+</nav>
+
+<main>
+<div class="hero" id="inicio">
+  <div class="wrap">
+    <div>
+      <h1>Sites e sistemas que vendem</h1>
+      <p>Apps, landing pages e automações no WhatsApp para negócios locais. Atendimento direto, rápido e sem enrolação.</p>
+      <div class="actions">
+        <a class="btn btn-wa" href="https://wa.me/5534988292621?text=Olá!%20Gostaria%20de%20falar%20sobre%20um%20projeto%20com%20a%20D.Labs." target="_blank" rel="noopener">Pedir orçamento no WhatsApp</a>
+        <a class="btn" href="#projetos">Ver projetos</a>
+      </div>
+    </div>
+    <div class="chat" aria-label="Exemplo de atendimento automático">
+      <header>Seu negócio <span>exemplo de automação</span></header>
+      <div class="msg">Oi! Vocês têm cardápio online?</div>
+      <div class="msg me">Temos sim! É só abrir o link e escolher. 😊</div>
+      <div class="msg">Consigo fazer uma reserva?</div>
+      <div class="msg me">Claro! Para qual dia e quantas pessoas?</div>
+    </div>
+  </div>
+</div>
+
+<section id="servicos">
+  <div class="wrap">
+    <h2>O que a D.Labs faz</h2>
+    <p class="sub">Soluções sob medida para você atender mais rápido e perder menos cliente no caminho.</p>
+    <div class="services">
+      <article class="service">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M7 6.5h.01"/></svg>
+        <h3>Sites e landing pages</h3>
+        <p>Páginas rápidas e profissionais para apresentar seu negócio e receber pedidos de orçamento.</p>
+      </article>
+      <article class="service">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg>
+        <h3>Sistemas e apps</h3>
+        <p>Cardápios digitais, agendamentos, catálogos e sistemas de gestão feitos para a sua rotina.</p>
+      </article>
+      <article class="service">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg>
+        <h3>Automações no WhatsApp</h3>
+        <p>Respostas automáticas para as perguntas que se repetem todo dia, sem perder o toque humano.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="projetos">
+  <div class="wrap">
+    <h2>Projetos recentes</h2>
+    <p class="sub">Trabalhos entregues com foco em qualidade e resultado.</p>
+    <div class="projects">
+      <article class="proj">
+        <div class="thumb"><img src="./imagens/app-churrascaria.png" alt="Aplicativo de gestão para reservas e cardápios" loading="lazy"></div>
+        <div class="body"><small>Desenvolvimento de app</small><h3>Aplicativo para o seu negócio</h3><p>Reservas e cardápios agilizando o atendimento e a organização.</p></div>
+      </article>
+      <article class="proj">
+        <div class="thumb"><img src="./imagens/edicao-video.png" alt="Edição profissional de vídeo e imagem" loading="lazy"></div>
+        <div class="body"><small>Edição de vídeos</small><h3>Edição para suas redes sociais</h3><p>YouTube, Instagram, TikTok, reels, cortes e muito mais.</p></div>
+      </article>
+      <article class="proj">
+        <div class="thumb"><img src="./imagens/capa-tinna.png" alt="Capa de e-book diagramado e publicado" loading="lazy"></div>
+        <div class="body"><small>Publicação digital</small><h3>E-book profissional</h3><p>Diagramação e publicação para plataformas de produtos digitais.</p></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contato">
+  <div class="wrap">
+    <h2>Pronto para tirar o projeto do papel?</h2>
+    <p class="sub">Chama no WhatsApp e pede um orçamento sem compromisso.</p>
+    <a class="btn btn-wa" href="https://wa.me/5534988292621?text=Olá!%20Gostaria%20de%20falar%20sobre%20um%20projeto%20com%20a%20D.Labs." target="_blank" rel="noopener">Falar no WhatsApp</a>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <strong class="logo">D.Labs Soluções Digitais</strong>
+    Uberaba, MG — atendimento online para todo o Brasil.<br>
+    © 2026 D.Labs Soluções Digitais. Todos os direitos reservados.
+  </div>
+</footer>
+
+<a class="float" href="https://wa.me/5534988292621?text=Olá!%20Gostaria%20de%20falar%20sobre%20um%20projeto%20com%20a%20D.Labs." target="_blank" rel="noopener" aria-label="Falar no WhatsApp">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12a9 9 0 0 1-13.4 7.8L3 21l1.2-4.6A9 9 0 1 1 21 12z"/></svg>
+</a>
+</body>
+</html>
