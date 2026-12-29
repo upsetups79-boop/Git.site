@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>D.Labs Soluções Digitais — Sites e sistemas que vendem</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800;900&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}body{font-family:'Inter',sans-serif;margin:0;background:#070b14;color:#e2e8f0;overflow-x:hidden}
+.hero{position:relative;padding:110px 20px 90px;text-align:center;background:radial-gradient(circle at 50% -10%,#1d4ed8 0%,#0b1226 45%,#070b14 75%)}
+.badge{display:inline-block;background:rgba(59,130,246,.15);border:1px solid rgba(96,165,250,.4);color:#93c5fd;padding:8px 18px;border-radius:999px;font-size:.9rem;font-weight:600;margin-bottom:26px}
+.hero h1{font-size:3.6rem;font-weight:900;color:#fff;margin:0 auto 22px;max-width:860px;line-height:1.08;letter-spacing:-1.5px}
+.hero h1 span{background:linear-gradient(90deg,#60a5fa,#a78bfa);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{font-size:1.3rem;color:#a5b4fc;max-width:640px;margin:0 auto 42px;line-height:1.6}
+.cta{display:inline-block;background:linear-gradient(90deg,#22c55e,#16a34a);color:#fff;padding:18px 40px;text-decoration:none;font-size:1.15rem;font-weight:800;border-radius:14px;box-shadow:0 10px 30px rgba(34,197,94,.45);transition:.25s}
+.cta:hover{transform:translateY(-3px)}
+.dash{max-width:880px;margin:64px auto 0;background:linear-gradient(160deg,#111c33,#0b1226);border:1px solid #26365e;border-radius:20px;padding:26px;box-shadow:0 30px 80px rgba(0,0,0,.6);text-align:left}
+.dash .bar{display:flex;gap:8px;margin-bottom:22px}
+.dash .bar i{width:12px;height:12px;border-radius:50%;display:block}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:16px}
+.stat{background:#0f1a30;border:1px solid #22345c;border-radius:14px;padding:20px}
+.stat b{display:block;font-size:1.7rem;color:#fff}
+.stat span{color:#7d8db0;font-size:.9rem}
+.chart{display:flex;align-items:flex-end;gap:10px;height:120px;margin-top:22px;padding:18px;background:#0f1a30;border:1px solid #22345c;border-radius:14px}
+.chart i{flex:1;border-radius:8px 8px 0 0;background:linear-gradient(180deg,#60a5fa,#2563eb);display:block}
+section{padding:90px 20px;text-align:center}
+section h2{font-size:2.6rem;font-weight:900;color:#fff;margin:0 0 12px}
+section .sub{color:#94a3b8;margin:0 auto 54px;font-size:1.15rem;max-width:600px;line-height:1.6}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:28px;max-width:1120px;margin:0 auto}
+.card{background:linear-gradient(160deg,#131f3a,#0d1526);border:1px solid #26365e;border-radius:18px;padding:40px 30px;text-align:left;transition:.3s}
+.card:hover{transform:translateY(-6px);border-color:#3b82f6}
+.card .icon{width:64px;height:64px;border-radius:16px;background:linear-gradient(135deg,#2563eb,#7c3aed);display:flex;align-items:center;justify-content:center;font-size:30px;margin-bottom:22px}
+.card h3{color:#fff;margin:0 0 12px;font-size:1.35rem}
+.card p{color:#94a3b8;line-height:1.6;margin:0}
+.services{background:#0a101f;border-top:1px solid #1c2a4a;border-bottom:1px solid #1c2a4a}
+.proj{background:#0d1526;border:1px solid #26365e;border-radius:18px;overflow:hidden;text-align:left}
+.proj img{width:100%;height:210px;object-fit:cover;display:block}
+.proj .body{padding:26px}
+.tag{display:inline-block;background:rgba(96,165,250,.14);color:#93c5fd;font-size:.85rem;font-weight:700;padding:6px 14px;border-radius:999px;margin-bottom:14px;border:1px solid rgba(96,165,250,.35)}
+.proj h3{color:#fff;margin:0 0 10px;font-size:1.3rem}
+.proj p{color:#94a3b8;line-height:1.55;margin:0}
+.contact{background:radial-gradient(circle at 50% 120%,#14532d 0%,#0a101f 60%);border-top:1px solid #1c2a4a}
+footer{background:#070b14;color:#7d8db0;padding:40px 20px;text-align:center;border-top:1px solid #1c2a4a;line-height:1.7}
+.wa-float{position:fixed;right:22px;bottom:22px;background:#22c55e;color:#fff;width:64px;height:64px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:30px;text-decoration:none;box-shadow:0 10px 28px rgba(0,0,0,.55);z-index:99}
+@media(max-width:600px){.hero h1{font-size:2.4rem}section h2{font-size:2rem}}
+</style>
+</head>
+<body>
+<header class="hero">
+<div class="badge">💻 D.Labs Soluções Digitais · Uberaba-MG</div>
+<h1>Sites e sistemas<br>que <span>vendem</span></h1>
+<p>Apps, landing pages e automações no WhatsApp para negócios locais. Atendimento direto, rápido e sem enrolação.</p>
+<a class="cta" href="https://wa.me/5534988292621?text=Olá!%20Gostaria%20de%20falar%20sobre%20um%20projeto%20com%20a%20D.Labs." target="_blank" rel="noopener">Pedir orçamento no WhatsApp</a>
+<div class="dash">
+<div class="bar"><i style="background:#f87171"></i><i style="background:#fbbf24"></i><i style="background:#34d399"></i></div>
+<div class="stats">
+<div class="stat"><b>+Pedidos</b><span>cardápio e catálogo online</span></div>
+<div class="stat"><b>24h</b><span>resposta automática no WhatsApp</span></div>
+<div class="stat"><b>1 link</b><span>para divulgar em todo lugar</span></div>
+</div>
+<div class="chart"><i style="height:30%"></i><i style="height:45%"></i><i style="height:40%"></i><i style="height:62%"></i><i style="height:58%"></i><i style="height:80%"></i><i style="height:100%"></i></div>
+</div>
+</header>
+<section class="services">
+<h2>O que a D.Labs faz</h2>
+<p class="sub">Soluções sob medida para você atender mais rápido e perder menos cliente no caminho.</p>
+<div class="grid">
+<div class="card"><div class="icon">🌐</div><h3>Sites e Landing Pages</h3><p>Páginas rápidas e profissionais para apresentar seu negócio e receber pedidos de orçamento.</p></div>
+<div class="card"><div class="icon">📱</div><h3>Sistemas e Apps</h3><p>Cardápios digitais, agendamentos, catálogos e sistemas de gestão feitos para a sua rotina.</p></div>
+<div class="card"><div class="icon">🤖</div><h3>Automações no WhatsApp</h3><p>Respostas automáticas para as perguntas que se repetem todo dia, sem perder o toque humano.</p></div>
+</div>
+</section>
+<section>
+<h2>Projetos recentes</h2>
+<p class="sub">Trabalhos entregues com foco em qualidade e resultado.</p>
+<div class="grid">
+<div class="proj"><img src="./imagens/app-churrascaria.png" alt="Aplicativo de gestão para reservas e cardápios"><div class="body"><span class="tag">Desenvolvimento de App</span><h3>Aplicativo para o seu negócio</h3><p>Reservas e cardápios agilizando o atendimento e a organização.</p></div></div>
+<div class="proj"><img src="./imagens/edicao-video.png" alt="Edição profissional de vídeo e imagem"><div class="body"><span class="tag">Edição de vídeos</span><h3>Edição para suas redes sociais</h3><p>YouTube, Instagram, TikTok, reels, cortes e muito mais.</p></div></div>
+<div class="proj"><img src="./imagens/capa-tinna.png" alt="Capa de e-book diagramado e publicado"><div class="body"><span class="tag">Publicação Digital</span><h3>E-book profissional</h3><p>Diagramação e publicação para plataformas de produtos digitais.</p></div></div>
+</div>
+</section>
+<section class="contact">
+<h2>Pronto para tirar o projeto do papel?</h2>
+<p class="sub">Chama no WhatsApp e pede um orçamento sem compromisso.</p>
+<a class="cta" href="https://wa.me/5534988292621?text=Olá!%20Gostaria%20de%20falar%20sobre%20um%20projeto%20com%20a%20D.Labs." target="_blank" rel="noopener">Falar no WhatsApp</a>
+</section>
+<footer><strong style="color:#fff;font-size:1.1rem">D.Labs Soluções Digitais</strong><br>Uberaba, MG — atendimento online para todo o Brasil.<br>&copy; 2026 D.Labs Soluções Digitais. Todos os direitos reservados.</footer>
+<a class="wa-float" href="https://wa.me/5534988292621?text=Olá!%20Gostaria%20de%20falar%20sobre%20um%20projeto%20com%20a%20D.Labs." target="_blank" rel="noopener" aria-label="WhatsApp">💬</a>
+</body>
+</html>
